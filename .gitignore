@@ -239,4 +239,5 @@ TeSS/
 tess.yml
 secrets.yml
 app-secrets*
-values.yaml
+values-*.yaml
+make.sh
