@@ -7,6 +7,7 @@ image:
 app:
   host: localhost
   # ssoRedirectUri: https://your-website.com/users/auth/oidc/callback
+  # orcidRedirectUri: https://your-website.com/orcid/callback
   port: 3000
   requestCPU: 500m
   limitCPU: 800m
